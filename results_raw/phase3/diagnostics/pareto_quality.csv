@@ -1,0 +1,4 @@
+scenario_mw,n_nsga_candidates,n_nsga_front,n_baseline_points,n_baseline_front,n_combined_front,hypervolume_nsga,hypervolume_baselines,hypervolume_combined,hypervolume_nsga_method,hypervolume_baselines_method,hypervolume_combined_method,coverage_nsga_over_baselines,coverage_baselines_over_nsga
+250.0,2136,1412,8,8,1302,0.0007666666666666667,0.006666666666666667,0.0067,monte_carlo_reduced_front,monte_carlo_reduced_front,monte_carlo_reduced_front,0.0,0.16807116104868913
+500.0,2373,1409,8,8,1297,0.0013,0.006666666666666667,0.006833333333333334,monte_carlo_reduced_front,monte_carlo_reduced_front,monte_carlo_reduced_front,0.0,0.2402022756005057
+1000.0,2309,1903,8,8,1603,0.005433333333333333,0.007066666666666666,0.0079,monte_carlo_reduced_front,monte_carlo_reduced_front,monte_carlo_reduced_front,0.0,0.2451277609354699

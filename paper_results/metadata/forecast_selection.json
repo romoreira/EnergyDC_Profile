@@ -1,0 +1,16 @@
+{
+  "selected_model": "seasonal_persistence",
+  "selection_rule": "lowest rolling-holdout mean RMSE",
+  "mean_rmse": [
+    {
+      "model": "seasonal_persistence",
+      "RMSE": 100048.40377404525
+    },
+    {
+      "model": "attention_lstm",
+      "RMSE": 541188.0382991295
+    }
+  ],
+  "uncertainty_fraction": 0.08701475035998259,
+  "uncertainty_rule": "90th percentile of relative holdout error, clipped to 5%-30%"
+}

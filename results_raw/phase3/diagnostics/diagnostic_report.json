@@ -1,0 +1,108 @@
+{
+  "forecast": {
+    "winner_rmse": "seasonal_persistence",
+    "mean_metrics": [
+      {
+        "model": "attention_lstm",
+        "MAE": 163693.19081751542,
+        "RMSE": 541188.0382991295,
+        "sMAPE_percent": 5.806599203092835,
+        "R2": 0.9519358207084653
+      },
+      {
+        "model": "seasonal_persistence",
+        "MAE": 59447.98235185187,
+        "RMSE": 100048.40377404525,
+        "sMAPE_percent": 4.389207647775102,
+        "R2": 0.9983573483236865
+      }
+    ]
+  },
+  "pareto_quality": [
+    {
+      "scenario_mw": 250.0,
+      "n_nsga_candidates": 2136,
+      "n_nsga_front": 1412,
+      "n_baseline_points": 8,
+      "n_baseline_front": 8,
+      "n_combined_front": 1302,
+      "hypervolume_nsga": 0.0007666666666666667,
+      "hypervolume_baselines": 0.006666666666666667,
+      "hypervolume_combined": 0.0067,
+      "hypervolume_nsga_method": "monte_carlo_reduced_front",
+      "hypervolume_baselines_method": "monte_carlo_reduced_front",
+      "hypervolume_combined_method": "monte_carlo_reduced_front",
+      "coverage_nsga_over_baselines": 0.0,
+      "coverage_baselines_over_nsga": 0.16807116104868913
+    },
+    {
+      "scenario_mw": 500.0,
+      "n_nsga_candidates": 2373,
+      "n_nsga_front": 1409,
+      "n_baseline_points": 8,
+      "n_baseline_front": 8,
+      "n_combined_front": 1297,
+      "hypervolume_nsga": 0.0013,
+      "hypervolume_baselines": 0.006666666666666667,
+      "hypervolume_combined": 0.006833333333333334,
+      "hypervolume_nsga_method": "monte_carlo_reduced_front",
+      "hypervolume_baselines_method": "monte_carlo_reduced_front",
+      "hypervolume_combined_method": "monte_carlo_reduced_front",
+      "coverage_nsga_over_baselines": 0.0,
+      "coverage_baselines_over_nsga": 0.2402022756005057
+    },
+    {
+      "scenario_mw": 1000.0,
+      "n_nsga_candidates": 2309,
+      "n_nsga_front": 1903,
+      "n_baseline_points": 8,
+      "n_baseline_front": 8,
+      "n_combined_front": 1603,
+      "hypervolume_nsga": 0.005433333333333333,
+      "hypervolume_baselines": 0.007066666666666666,
+      "hypervolume_combined": 0.0079,
+      "hypervolume_nsga_method": "monte_carlo_reduced_front",
+      "hypervolume_baselines_method": "monte_carlo_reduced_front",
+      "hypervolume_combined_method": "monte_carlo_reduced_front",
+      "coverage_nsga_over_baselines": 0.0,
+      "coverage_baselines_over_nsga": 0.2451277609354699
+    }
+  ],
+  "seed_stability": [
+    {
+      "scenario_mw": 250.0,
+      "n_seeds": 20,
+      "mean_best_index": 0.4249168911239044,
+      "median_best_index": 0.42437818530001037,
+      "sd_best_index": 0.014748268804004597,
+      "min_best_index": 0.401968519153449,
+      "max_best_index": 0.45379867805722085,
+      "coefficient_of_variation": 0.034708596226889106
+    },
+    {
+      "scenario_mw": 500.0,
+      "n_seeds": 20,
+      "mean_best_index": 0.4403211808391002,
+      "median_best_index": 0.4364587287592123,
+      "sd_best_index": 0.02221140973468723,
+      "min_best_index": 0.4045082463685781,
+      "max_best_index": 0.4886012453858496,
+      "coefficient_of_variation": 0.05044365499828999
+    },
+    {
+      "scenario_mw": 1000.0,
+      "n_seeds": 20,
+      "mean_best_index": 0.4914773729202686,
+      "median_best_index": 0.4887365365993973,
+      "sd_best_index": 0.02361543809573009,
+      "min_best_index": 0.44798589791420573,
+      "max_best_index": 0.5409695422871983,
+      "coefficient_of_variation": 0.04804989893107688
+    }
+  ],
+  "interpretation": {
+    "index": "A positive nsga_minus_baseline means NSGA-II has a higher fixed index than that baseline.",
+    "hypervolume": "Higher hypervolume is better in the normalized eight-objective space.",
+    "coverage": "coverage_nsga_over_baselines is the fraction of baseline points dominated by NSGA-II."
+  }
+}

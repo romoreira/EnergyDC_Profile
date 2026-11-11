@@ -1,0 +1,65 @@
+{
+  "index_name": "fixed_planning_index",
+  "index_definition": "0.25 economic utility + 0.25 fixed-broadband utility + 0.25 renewable-capacity utility + 0.25 carbon-intensity utility",
+  "index_weights": {
+    "economic": 0.25,
+    "connectivity": 0.25,
+    "renewable": 0.25,
+    "carbon": 0.25
+  },
+  "policy_weight_profiles": {
+    "equal": {
+      "economic": 0.25,
+      "connectivity": 0.25,
+      "renewable": 0.25,
+      "carbon": 0.25
+    },
+    "economic_priority": {
+      "economic": 0.4,
+      "connectivity": 0.2,
+      "renewable": 0.2,
+      "carbon": 0.2
+    },
+    "connectivity_priority": {
+      "economic": 0.2,
+      "connectivity": 0.4,
+      "renewable": 0.2,
+      "carbon": 0.2
+    },
+    "renewable_priority": {
+      "economic": 0.2,
+      "connectivity": 0.2,
+      "renewable": 0.4,
+      "carbon": 0.2
+    },
+    "carbon_priority": {
+      "economic": 0.2,
+      "connectivity": 0.2,
+      "renewable": 0.2,
+      "carbon": 0.4
+    }
+  },
+  "readiness_index_definition": "Equal-weight mean of economic, connectivity, energy scale, renewable capacity, carbon intensity, demographic scale, and road logistics components",
+  "readiness_index_weights": {
+    "economic": 0.14285714285714285,
+    "connectivity": 0.14285714285714285,
+    "energy_scale": 0.14285714285714285,
+    "renewable": 0.14285714285714285,
+    "carbon": 0.14285714285714285,
+    "demographic": 0.14285714285714285,
+    "logistics": 0.14285714285714285
+  },
+  "index_optimal_baseline": "Exact greedy optimum of the equal-weight scalar index under the same per-state caps; used as an upper-bound reference, not as an NSGA-II algorithmic competitor.",
+  "utility_scaling": "state-level min-max scaling fixed before candidate comparison; carbon intensity is reversed so higher utility is better",
+  "decision_variable": "new AI/data-center IT load allocated by state in MW",
+  "pue": 1.3,
+  "utilization": 0.7,
+  "beta": 0.05,
+  "constraint": "allocation_s <= beta * current_energy_consumption_s / (8760 * PUE * utilization), sum_s allocation_s = scenario_mw",
+  "validation_counts": {
+    "rows_seen": 671,
+    "rows_feasible": 671,
+    "rows_rejected": 0
+  },
+  "interpretation": "The index is a planning score. It is not a causal sustainability effect or an observed outcome."
+}

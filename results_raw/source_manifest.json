@@ -1,0 +1,392 @@
+[
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2007-2010.csv",
+    "size_bytes": 97786908,
+    "sha256_16": "ecd858b8bd7f264b"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2007-2010_Colunas.csv",
+    "size_bytes": 11602410,
+    "sha256_16": "d743578973f9f68f"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2011-2012.csv",
+    "size_bytes": 190827518,
+    "sha256_16": "0639dafedb3b2ce6"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2011-2012_Colunas.csv",
+    "size_bytes": 14568578,
+    "sha256_16": "118141038ca61947"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2013-2014.csv",
+    "size_bytes": 237037116,
+    "sha256_16": "8457a18579c1955b"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2013-2014_Colunas.csv",
+    "size_bytes": 20508504,
+    "sha256_16": "b99b79866093f30f"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2015-2016.csv",
+    "size_bytes": 276161040,
+    "sha256_16": "fab2c07ec2e98fde"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2015-2016_Colunas.csv",
+    "size_bytes": 21775892,
+    "sha256_16": "3feb8eef998c3795"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2017-2018.csv",
+    "size_bytes": 344074827,
+    "sha256_16": "c0b0ee700f58f87f"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2017-2018_Colunas.csv",
+    "size_bytes": 29440606,
+    "sha256_16": "7383498f2264e0cc"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2019-2020.csv",
+    "size_bytes": 428843233,
+    "sha256_16": "53fbb47052cba199"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2019_2020_Colunas.csv",
+    "size_bytes": 36326301,
+    "sha256_16": "dc6188fa05c5fd25"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2021.csv",
+    "size_bytes": 908876080,
+    "sha256_16": "668fb5484857ac3b"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2021_Colunas.csv",
+    "size_bytes": 167959021,
+    "sha256_16": "fd7272e232dca714"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2022.csv",
+    "size_bytes": 981838047,
+    "sha256_16": "8ea712c61c565565"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2022_Colunas.csv",
+    "size_bytes": 137104374,
+    "sha256_16": "32f7882d33bb9d0f"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2023.csv",
+    "size_bytes": 1087868590,
+    "sha256_16": "b29dd1e17f69bf18"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2023_Colunas.csv",
+    "size_bytes": 141448757,
+    "sha256_16": "bbc62ff3dad0557f"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2024.csv",
+    "size_bytes": 1160382400,
+    "sha256_16": "39c9c6d96f537194"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2024_Colunas.csv",
+    "size_bytes": 159096229,
+    "sha256_16": "f30cf9b3e6cb6e5b"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2025.csv",
+    "size_bytes": 1191434811,
+    "sha256_16": "cda802ed4d9bad32"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2025_Colunas.csv",
+    "size_bytes": 157645104,
+    "sha256_16": "3f44bdc612a24164"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2026.csv",
+    "size_bytes": 926790600,
+    "sha256_16": "bb155ff143970649"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2026_Colunas.csv",
+    "size_bytes": 147608246,
+    "sha256_16": "a5f9bb6c730e1464"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_Total.csv",
+    "size_bytes": 3549,
+    "sha256_16": "b63190110b18c177"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Densidade_Banda_Larga_Fixa.csv",
+    "size_bytes": 71305379,
+    "sha256_16": "b6e504da24d5dc3f"
+  },
+  {
+    "relative_path": "ANATEL/acessos_banda_larga_fixa/Densidades.pdf",
+    "size_bytes": 139962,
+    "sha256_16": "86281398ed7ead48"
+  },
+  {
+    "relative_path": "DATACENTERS/Estudo_Completo_DataCenters_jun2023.pdf",
+    "size_bytes": 17868790,
+    "sha256_16": "b90696e9881a4836"
+  },
+  {
+    "relative_path": "DEMOGRAFIA/serie_2001_2020_TCU.xls",
+    "size_bytes": 46592,
+    "sha256_16": "f437e1ebb99e1571"
+  },
+  {
+    "relative_path": "DNIT/contagem_trafego_vmda2022_snv_202301b.xlsx",
+    "size_bytes": 2000377,
+    "sha256_16": "b08333fd148c607f"
+  },
+  {
+    "relative_path": "DNIT/levantamentos_pavimentada_2026_09.csv",
+    "size_bytes": 17284769,
+    "sha256_16": "4722a035228df235"
+  },
+  {
+    "relative_path": "DNIT/snv_202407a.xlsx",
+    "size_bytes": 943546,
+    "sha256_16": "90143e9d3f05596b"
+  },
+  {
+    "relative_path": "EMISSOES/Dados-nacionais-14.0.xlsx",
+    "size_bytes": 206691462,
+    "sha256_16": "33bf5ed4f0cb5f1e"
+  },
+  {
+    "relative_path": "EPE/Consumo-Mensal-Dicionario-de-Dados.pdf",
+    "size_bytes": 218886,
+    "sha256_16": "dc8d94698092e87b"
+  },
+  {
+    "relative_path": "EPE/Dados_abertos_Consumo_Mensal.xlsx",
+    "size_bytes": 13923990,
+    "sha256_16": "2530c2209117b5b7"
+  },
+  {
+    "relative_path": "GERACAO_RENOVAVEL/dm-siga-sistema-de-informacoes-de-geracao-da-aneel.pdf",
+    "size_bytes": 176580,
+    "sha256_16": "765488e53aef975f"
+  },
+  {
+    "relative_path": "GERACAO_RENOVAVEL/siga-empreendimentos-geracao-diario.csv",
+    "size_bytes": 7816981,
+    "sha256_16": "98de56b489f870fb"
+  },
+  {
+    "relative_path": "GERACAO_RENOVAVEL/siga-empreendimentos-geracao.csv",
+    "size_bytes": 7883527,
+    "sha256_16": "9f21aa730a5ccde8"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls",
+    "size_bytes": 174080,
+    "sha256_16": "6d9567b89cbf89ed"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls",
+    "size_bytes": 182784,
+    "sha256_16": "0251fc86ee8a556c"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls",
+    "size_bytes": 182784,
+    "sha256_16": "4b107e0e52c34492"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls",
+    "size_bytes": 182784,
+    "sha256_16": "a30e838c67bf3a68"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls",
+    "size_bytes": 182784,
+    "sha256_16": "ecaec76a53648ee1"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls",
+    "size_bytes": 259584,
+    "sha256_16": "cfd39a2a9ff2ba9e"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls",
+    "size_bytes": 182784,
+    "sha256_16": "0fe28daa2fd8e186"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls",
+    "size_bytes": 182784,
+    "sha256_16": "58d5b7d68f9315e3"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls",
+    "size_bytes": 182784,
+    "sha256_16": "b9439cd17987c01f"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls",
+    "size_bytes": 182784,
+    "sha256_16": "17910efba74c255e"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls",
+    "size_bytes": 183296,
+    "sha256_16": "3106e5bf78849b2c"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls",
+    "size_bytes": 173056,
+    "sha256_16": "32d62456c7595e37"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls",
+    "size_bytes": 182784,
+    "sha256_16": "5a776a6c7ef2b2ec"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls",
+    "size_bytes": 183296,
+    "sha256_16": "8368e326e1bc3450"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls",
+    "size_bytes": 182784,
+    "sha256_16": "90664565db244416"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls",
+    "size_bytes": 182784,
+    "sha256_16": "659e710c78da8fd1"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls",
+    "size_bytes": 183296,
+    "sha256_16": "a382450333ab8586"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls",
+    "size_bytes": 182784,
+    "sha256_16": "860bdb0c792199ac"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls",
+    "size_bytes": 182784,
+    "sha256_16": "ac3dc4f035cf1156"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls",
+    "size_bytes": 182784,
+    "sha256_16": "afd93617cad6ed48"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls",
+    "size_bytes": 183296,
+    "sha256_16": "5cfc08ef663f8b5c"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls",
+    "size_bytes": 182784,
+    "sha256_16": "22833933fac2a725"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls",
+    "size_bytes": 182272,
+    "sha256_16": "d48f04dba610879a"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls",
+    "size_bytes": 259584,
+    "sha256_16": "06c82314a723a446"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls",
+    "size_bytes": 182784,
+    "sha256_16": "784796b4675c45a6"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls",
+    "size_bytes": 182784,
+    "sha256_16": "0dab10a6142e53a9"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls",
+    "size_bytes": 181760,
+    "sha256_16": "3886cbba7c5f0734"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls",
+    "size_bytes": 182784,
+    "sha256_16": "b949ccc0eeda260b"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls",
+    "size_bytes": 182784,
+    "sha256_16": "cbaccc0a2a3d6b63"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls",
+    "size_bytes": 182784,
+    "sha256_16": "c4969ac7e508bac7"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls",
+    "size_bytes": 182784,
+    "sha256_16": "a88798b03a869a49"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls",
+    "size_bytes": 182784,
+    "sha256_16": "ce65c01c3746be5b"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls",
+    "size_bytes": 183296,
+    "sha256_16": "6979568581bb6ad8"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Especiais_2002_2023_xls/tab01.xls",
+    "size_bytes": 41472,
+    "sha256_16": "1ba68fb88064184c"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Especiais_2002_2023_xls/tab02.xls",
+    "size_bytes": 40960,
+    "sha256_16": "667912b3971dc1e5"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Especiais_2002_2023_xls/tab03.xls",
+    "size_bytes": 41472,
+    "sha256_16": "40d443d0dc703bd4"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Especiais_2002_2023_xls/tab04.xls",
+    "size_bytes": 41984,
+    "sha256_16": "5cc2d4975fe53e47"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls",
+    "size_bytes": 233472,
+    "sha256_16": "f7ce71723d9b3015"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls",
+    "size_bytes": 230912,
+    "sha256_16": "3643e5ed8ad2adfa"
+  },
+  {
+    "relative_path": "PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls",
+    "size_bytes": 302592,
+    "sha256_16": "b75a6f89d20575d4"
+  }
+]

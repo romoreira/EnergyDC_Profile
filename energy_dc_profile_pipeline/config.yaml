@@ -1,0 +1,50 @@
+data_root: /mnt/d/SUSTAINABILITY_TRACE_BRAZIL
+output_root: /mnt/d/SUSTAINABILITY_TRACE_BRAZIL_RESULTS
+
+historical_start: 2007
+historical_end: 2020
+seed: 42
+csv_chunksize: 250000
+
+pdf_search_terms:
+  - data center
+  - estado
+  - UF
+  - capacidade
+  - kVA
+  - MW
+  - energia
+  - fibra
+  - localização
+  - competitividade
+  - renovável
+
+temporal:
+  window_sizes: [3, 4]
+  horizons: [1, 2, 3]
+  lstm_hidden: 32
+  lstm_layers: 1
+  dropout: 0.15
+  epochs: 120
+  patience: 15
+  learning_rate: 0.001
+  batch_size: 32
+
+optimization:
+  scenarios_mw: [250, 500, 1000]
+  pue_values: [1.2, 1.3, 1.4]
+  utilization_values: [0.5, 0.7, 0.8]
+  beta_values: [0.02, 0.05, 0.10]
+  base_pue: 1.3
+  base_utilization: 0.7
+  base_beta: 0.05
+  population_size: 160
+  generations: 250
+  seeds: [42, 43, 44, 45, 46]
+
+plot:
+  dpi: 300
+  figsize_width: 10
+  figsize_height: 6
+  font_size: 16
+

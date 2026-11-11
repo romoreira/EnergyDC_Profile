@@ -1,0 +1,15 @@
+{
+  "decision_variable": "x_s = new AI/data-center IT-load capacity in MW",
+  "constraint": "sum_s x_s = X_total; x_s*8760*PUE*utilization <= beta*current_energy_consumption_s",
+  "objectives": [
+    "maximize GDP utility",
+    "maximize fixed-broadband utility",
+    "maximize renewable-capacity utility",
+    "minimize carbon-intensity load"
+  ],
+  "scenarios_mw": [
+    250,
+    500,
+    1000
+  ]
+}

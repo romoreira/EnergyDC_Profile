@@ -1,0 +1,54 @@
+{
+  "phase": "forecast_aware_diversified_multiobjective_planning",
+  "monthly_source": "/mnt/d/SUSTAINABILITY_TRACE_BRAZIL/EPE/Dados_abertos_Consumo_Mensal.xlsx",
+  "forecast_model": "global attention-LSTM with twelve monthly lags, seasonal features and log1p consumption scaling",
+  "forecast_target": "next twelve months of state electricity consumption",
+  "forecast_feeds_optimizer": true,
+  "decision_variable": "new AI/data-center IT load by state in MW",
+  "objectives": [
+    "economic",
+    "connectivity",
+    "renewable",
+    "demographic",
+    "logistics",
+    "energy_scale",
+    "carbon",
+    "concentration_hhi"
+  ],
+  "objective_direction": "all objectives are minimized internally; carbon is negative carbon utility and concentration_hhi is lower-is-better",
+  "constraints": {
+    "forecast_energy_headroom": "x_s * 8760 * PUE * utilization <= beta * forecast_energy_s",
+    "sum_capacity": "sum_s x_s = scenario_mw",
+    "maximum_state_share": 0.3,
+    "minimum_macroregion_share": 0.05
+  },
+  "scenarios_mw": [
+    250.0,
+    500.0,
+    1000.0
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "population_size": 120,
+  "generations": 180
+}

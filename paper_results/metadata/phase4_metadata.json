@@ -1,0 +1,64 @@
+{
+  "phase": "objective_count_ablation",
+  "variants": [
+    "8_full",
+    "7_no_logistics",
+    "6_core",
+    "5_core",
+    "4_original"
+  ],
+  "scenarios_mw": [
+    250.0,
+    500.0,
+    1000.0
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "common_evaluation_space": [
+    "economic",
+    "connectivity",
+    "renewable",
+    "demographic",
+    "logistics",
+    "energy_scale",
+    "carbon",
+    "concentration_hhi"
+  ],
+  "native_hypervolume_warning": "Native hypervolumes have different dimensions; use common_hypervolume for cross-variant comparison.",
+  "forecast": {
+    "selected_model": "seasonal_persistence",
+    "selection_rule": "lowest rolling-holdout mean RMSE",
+    "mean_rmse": [
+      {
+        "model": "seasonal_persistence",
+        "RMSE": 100048.40377404525
+      },
+      {
+        "model": "attention_lstm",
+        "RMSE": 541188.0382991295
+      }
+    ],
+    "uncertainty_fraction": 0.08701475035998259,
+    "uncertainty_rule": "90th percentile of relative holdout error, clipped to 5%-30%"
+  }
+}

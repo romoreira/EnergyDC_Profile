@@ -1,0 +1,8 @@
+﻿feature,importance_mean,importance_std,explanation
+energy_consumption_mwh,2.8953534595310724,0.6570335299511819,"Permutation importance of a surrogate for mean NSGA-II allocation; descriptive, not causal."
+population,1.5260757714643716,0.3748887491829894,"Permutation importance of a surrogate for mean NSGA-II allocation; descriptive, not causal."
+broadband_value,0.9100486285106767,0.24439834108175476,"Permutation importance of a surrogate for mean NSGA-II allocation; descriptive, not causal."
+gdp_current_brl,0.7903202263529392,0.21549939659912565,"Permutation importance of a surrogate for mean NSGA-II allocation; descriptive, not causal."
+renewable_capacity_mw,0.29936454327609563,0.1073687849058949,"Permutation importance of a surrogate for mean NSGA-II allocation; descriptive, not causal."
+road_paved_km_proxy,0.12099524603620475,0.0739648784922733,"Permutation importance of a surrogate for mean NSGA-II allocation; descriptive, not causal."
+emissions_co2e_ar5_total,0.04617513532854589,0.015249428340472973,"Permutation importance of a surrogate for mean NSGA-II allocation; descriptive, not causal."

@@ -1,0 +1,12 @@
+{
+  "target": "energy_consumption_mwh",
+  "features": [
+    "energy_consumption_mwh",
+    "gdp_current_brl",
+    "population",
+    "broadband_value",
+    "emissions_co2e_ar5_total"
+  ],
+  "validation": "rolling-origin; no random split",
+  "imputation": "rows with missing model inputs are excluded; no values are invented"
+}

@@ -1,0 +1,59 @@
+{
+  "selected_forecast_model": {
+    "selected_model": "seasonal_persistence",
+    "selection_rule": "lowest rolling-holdout mean RMSE",
+    "mean_rmse": [
+      {
+        "model": "seasonal_persistence",
+        "RMSE": 100048.40377404525
+      },
+      {
+        "model": "attention_lstm",
+        "RMSE": 541188.0382991295
+      }
+    ],
+    "uncertainty_fraction": 0.08701475035998259,
+    "uncertainty_rule": "90th percentile of relative holdout error, clipped to 5%-30%"
+  },
+  "warm_started_with": [
+    "equal",
+    "economic",
+    "connectivity",
+    "renewable",
+    "demographic",
+    "logistics",
+    "energy_scale",
+    "carbon"
+  ],
+  "robust_constraint": "energy headroom uses forecast_low_mwh derived from 90th-percentile relative holdout error",
+  "scenarios_mw": [
+    250.0,
+    500.0,
+    1000.0
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "population_size": 120,
+  "generations": 180,
+  "old_results_preserved": true
+}

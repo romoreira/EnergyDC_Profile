@@ -1,0 +1,40 @@
+﻿test,target,horizon,comparison,statistic,p_value,effect_note,ci_low,ci_high
+Friedman,MAE,1,persistence;ridge;random_forest;attention_lstm,11.099999999999994,0.01119724671514405,Kendall W should be reported with the manuscript.,,
+Wilcoxon signed-rank,MAE,1,persistence vs ridge,0.0,0.125,Apply Holm correction across pairwise tests.,,
+Wilcoxon signed-rank,MAE,1,persistence vs random_forest,0.0,0.125,Apply Holm correction across pairwise tests.,,
+Wilcoxon signed-rank,MAE,1,persistence vs attention_lstm,0.0,0.125,Apply Holm correction across pairwise tests.,,
+Friedman,MAE,2,persistence;ridge;random_forest;attention_lstm,9.899999999999991,0.01943558072832033,Kendall W should be reported with the manuscript.,,
+Wilcoxon signed-rank,MAE,2,persistence vs ridge,0.0,0.125,Apply Holm correction across pairwise tests.,,
+Wilcoxon signed-rank,MAE,2,persistence vs random_forest,3.0,0.625,Apply Holm correction across pairwise tests.,,
+Wilcoxon signed-rank,MAE,2,persistence vs attention_lstm,0.0,0.125,Apply Holm correction across pairwise tests.,,
+Friedman,MAE,3,persistence;ridge;random_forest;attention_lstm,8.399999999999991,0.03842931885788862,Kendall W should be reported with the manuscript.,,
+Wilcoxon signed-rank,MAE,3,persistence vs ridge,2.0,0.375,Apply Holm correction across pairwise tests.,,
+Wilcoxon signed-rank,MAE,3,persistence vs random_forest,1.0,0.25,Apply Holm correction across pairwise tests.,,
+Wilcoxon signed-rank,MAE,3,persistence vs attention_lstm,0.0,0.125,Apply Holm correction across pairwise tests.,,
+Bootstrap,alloc_AC_mw,allocation,mean allocation,2.323506686514779,,95% percentile interval; not a causal uncertainty interval.,2.1751992656613903,2.4610839668473083
+Bootstrap,alloc_AL_mw,allocation,mean allocation,12.801910267726043,,95% percentile interval; not a causal uncertainty interval.,12.413953100178729,13.18883529969371
+Bootstrap,alloc_AP_mw,allocation,mean allocation,4.159453094597001,,95% percentile interval; not a causal uncertainty interval.,4.016304511012723,4.292531112996012
+Bootstrap,alloc_AM_mw,allocation,mean allocation,10.271499734014977,,95% percentile interval; not a causal uncertainty interval.,9.390435521891812,11.16637723548923
+Bootstrap,alloc_BA_mw,allocation,mean allocation,23.782395930322906,,95% percentile interval; not a causal uncertainty interval.,22.229606545641115,25.320615578582533
+Bootstrap,alloc_CE_mw,allocation,mean allocation,18.596102621299355,,95% percentile interval; not a causal uncertainty interval.,17.108147736915306,20.084091507537757
+Bootstrap,alloc_DF_mw,allocation,mean allocation,10.214157195472483,,95% percentile interval; not a causal uncertainty interval.,9.431364693067056,11.001411786778498
+Bootstrap,alloc_ES_mw,allocation,mean allocation,11.368706158756211,,95% percentile interval; not a causal uncertainty interval.,10.509253078490946,12.23831468941717
+Bootstrap,alloc_GO_mw,allocation,mean allocation,17.67842297434115,,95% percentile interval; not a causal uncertainty interval.,16.76474900086669,18.68763570501554
+Bootstrap,alloc_MA_mw,allocation,mean allocation,12.825717925039255,,95% percentile interval; not a causal uncertainty interval.,11.968245148559088,13.648784222697438
+Bootstrap,alloc_MT_mw,allocation,mean allocation,9.563893640433218,,95% percentile interval; not a causal uncertainty interval.,8.7106582572907,10.444527026729405
+Bootstrap,alloc_MS_mw,allocation,mean allocation,10.953578663529786,,95% percentile interval; not a causal uncertainty interval.,10.314795853765244,11.63510344377444
+Bootstrap,alloc_MG_mw,allocation,mean allocation,30.832301481264345,,95% percentile interval; not a causal uncertainty interval.,27.13863675327137,34.781865895931176
+Bootstrap,alloc_PA_mw,allocation,mean allocation,20.109646238451237,,95% percentile interval; not a causal uncertainty interval.,18.75923395369971,21.54259393234654
+Bootstrap,alloc_PB_mw,allocation,mean allocation,11.237383120168845,,95% percentile interval; not a causal uncertainty interval.,10.647979747975281,11.823311436911762
+Bootstrap,alloc_PR_mw,allocation,mean allocation,25.538571925245435,,95% percentile interval; not a causal uncertainty interval.,21.912508222601602,29.29146173085925
+Bootstrap,alloc_PE_mw,allocation,mean allocation,22.095959881003143,,95% percentile interval; not a causal uncertainty interval.,20.590178135710577,23.695891723279374
+Bootstrap,alloc_PI_mw,allocation,mean allocation,4.695318023096418,,95% percentile interval; not a causal uncertainty interval.,4.361094707323979,5.048838295135442
+Bootstrap,alloc_RJ_mw,allocation,mean allocation,15.213818265634998,,95% percentile interval; not a causal uncertainty interval.,13.65466816029342,16.946654679271287
+Bootstrap,alloc_RN_mw,allocation,mean allocation,13.475205989445787,,95% percentile interval; not a causal uncertainty interval.,12.823935117345638,14.109302924568468
+Bootstrap,alloc_RS_mw,allocation,mean allocation,20.65210261728298,,95% percentile interval; not a causal uncertainty interval.,18.425016570707292,22.85823807503934
+Bootstrap,alloc_RO_mw,allocation,mean allocation,11.819608860502258,,95% percentile interval; not a causal uncertainty interval.,11.30496661876288,12.342589893140836
+Bootstrap,alloc_RR_mw,allocation,mean allocation,3.2455396599543502,,95% percentile interval; not a causal uncertainty interval.,3.155536073457473,3.3387020896701056
+Bootstrap,alloc_SC_mw,allocation,mean allocation,36.498019214641666,,95% percentile interval; not a causal uncertainty interval.,33.63544608521614,39.43032164199679
+Bootstrap,alloc_SP_mw,allocation,mean allocation,39.956144544117684,,95% percentile interval; not a causal uncertainty interval.,34.705252840797264,45.80098685658171
+Bootstrap,alloc_SE_mw,allocation,mean allocation,7.1050576256856095,,95% percentile interval; not a causal uncertainty interval.,6.675652528625669,7.538973480047737
+Bootstrap,alloc_TO_mw,allocation,mean allocation,5.801303336822166,,95% percentile interval; not a causal uncertainty interval.,5.422081647231199,6.180637653470383

@@ -1,0 +1,42 @@
+{
+  "8_full": [
+    "economic",
+    "connectivity",
+    "renewable",
+    "demographic",
+    "logistics",
+    "energy_scale",
+    "carbon",
+    "concentration_hhi"
+  ],
+  "7_no_logistics": [
+    "economic",
+    "connectivity",
+    "renewable",
+    "demographic",
+    "energy_scale",
+    "carbon",
+    "concentration_hhi"
+  ],
+  "6_core": [
+    "economic",
+    "connectivity",
+    "renewable",
+    "energy_scale",
+    "carbon",
+    "concentration_hhi"
+  ],
+  "5_core": [
+    "economic",
+    "connectivity",
+    "renewable",
+    "carbon",
+    "concentration_hhi"
+  ],
+  "4_original": [
+    "economic",
+    "connectivity",
+    "renewable",
+    "carbon"
+  ]
+}

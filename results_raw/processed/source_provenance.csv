@@ -1,0 +1,23 @@
+﻿feature,source_file,temporal_status
+broadband_value,anatel_annual.csv,historical
+population,ibge_annual.csv,historical
+gdp_current_brl,ibge_annual.csv,historical
+gdp_volume_index,ibge_annual.csv,historical
+gva_current_brl,ibge_annual.csv,historical
+energy_consumption_mwh,epe_annual.csv,historical
+energy_consumers,epe_annual.csv,historical
+emissions_co2e_ar5_total,seeg_annual.csv,historical
+emissions_co2e_ar5_energy,seeg_annual.csv,historical
+population,historical panel,latest observed
+gdp_current_brl,historical panel,latest observed
+gdp_volume_index,historical panel,latest observed
+gva_current_brl,historical panel,latest observed
+energy_consumption_mwh,historical panel,latest observed
+energy_consumers,historical panel,latest observed
+broadband_value,historical panel,latest observed
+emissions_co2e_ar5_total,historical panel,latest observed
+emissions_co2e_ar5_energy,historical panel,latest observed
+renewable_capacity_mw,aneel_current.csv,current snapshot
+source_year,aneel_current.csv,current snapshot
+road_paved_km_proxy,dnit_current.csv,current snapshot
+source_year,dnit_current.csv,current snapshot

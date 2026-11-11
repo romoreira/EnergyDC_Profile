@@ -1,0 +1,26 @@
+name: energy-dc-profile
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - geopandas
+  - openpyxl
+  - xlrd
+  - pdfplumber
+  - pymupdf
+  - pyarrow
+  - pyyaml
+  - tabulate
+  - pip
+  - pip:
+      - pymoo
+      - shap
+      - SALib
+      - torch
+
