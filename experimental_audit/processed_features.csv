@@ -1,0 +1,161 @@
+﻿relative_path,feature,table_rows,nonempty_n,missing_n,uf_n,observed_start,observed_end,unit_hint
+phase3/processed/epe_monthly_consumption.csv,consumption_mwh,7344,7344,0,27,2004-01,2026-08,MWh (processed column convention)
+phase3/processed/phase3_profile.csv,population,27,27,0,27,,,persons
+phase3/processed/phase3_profile.csv,gdp_current_brl,27,27,0,27,,,currency: verify original GDP table multiplier and price basis
+phase3/processed/phase3_profile.csv,gdp_volume_index,27,27,0,27,,,index: verify reference/base year
+phase3/processed/phase3_profile.csv,gva_current_brl,27,27,0,27,,,currency: verify original GVA table multiplier and price basis
+phase3/processed/phase3_profile.csv,energy_consumption_mwh,27,27,0,27,,,MWh (processed column convention)
+phase3/processed/phase3_profile.csv,energy_consumers,27,27,0,27,,,verify data dictionary
+phase3/processed/phase3_profile.csv,broadband_value,27,27,0,27,,,verify density denominator versus access count in selected source
+phase3/processed/phase3_profile.csv,emissions_co2e_ar5_total,27,27,0,27,,,verify source tonnes CO2e and GWP-AR5 filtering
+phase3/processed/phase3_profile.csv,emissions_co2e_ar5_energy,27,27,0,27,,,"verify source tonnes CO2e, energy sector, GWP-AR5 filtering"
+phase3/processed/phase3_profile.csv,renewable_capacity_mw,27,27,0,27,,,MW (processed column convention); verify plant-status filter
+phase3/processed/phase3_profile.csv,road_paved_km_proxy,27,27,0,27,,,road proxy: verify selected field and original unit
+phase3/processed/phase3_profile.csv,source_year_dup,27,27,0,27,,,verify data dictionary
+phase3/processed/phase3_profile.csv,profile_type,27,27,0,27,,,verify data dictionary
+phase3/processed/phase3_profile.csv,carbon_intensity_co2e_per_mwh,27,27,0,27,,,state emissions/consumption proxy; not a grid emission factor
+phase3/processed/phase3_profile.csv,broadband_per_capita_proxy,27,27,0,27,,,derived proxy: verify denominator and source variable
+phase3/processed/phase3_profile.csv,renewable_mw_per_twh_proxy,27,27,0,27,,,verify data dictionary
+phase3/processed/phase3_profile.csv,gdp_readiness_score,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,connectivity_score,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,energy_scale_score,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,renewable_score,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,carbon_score,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,demographic_score,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,logistics_score,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,readiness_composite_descriptive,27,27,0,27,,,verify data dictionary
+phase3/processed/phase3_profile.csv,energy_mwh,27,27,0,27,,,MWh (processed column convention)
+phase3/processed/phase3_profile.csv,forecast_energy_mwh,27,27,0,27,,,"MWh; annual forecast, not an observation"
+phase3/processed/phase3_profile.csv,forecast_growth_ratio,27,27,0,27,,,verify data dictionary
+phase3/processed/phase3_profile.csv,gdp_score,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,carbon_intensity,27,27,0,27,,,state emissions/consumption proxy; not a grid emission factor
+phase3/processed/phase3_profile.csv,carbon_utility,27,27,0,27,,,normalized score/index
+phase3/processed/phase3_profile.csv,region,27,27,0,27,,,verify data dictionary
+phase3_improved/processed/profile_selected_forecast.csv,population,27,27,0,27,,,persons
+phase3_improved/processed/profile_selected_forecast.csv,gdp_current_brl,27,27,0,27,,,currency: verify original GDP table multiplier and price basis
+phase3_improved/processed/profile_selected_forecast.csv,gdp_volume_index,27,27,0,27,,,index: verify reference/base year
+phase3_improved/processed/profile_selected_forecast.csv,gva_current_brl,27,27,0,27,,,currency: verify original GVA table multiplier and price basis
+phase3_improved/processed/profile_selected_forecast.csv,energy_consumption_mwh,27,27,0,27,,,MWh (processed column convention)
+phase3_improved/processed/profile_selected_forecast.csv,energy_consumers,27,27,0,27,,,verify data dictionary
+phase3_improved/processed/profile_selected_forecast.csv,broadband_value,27,27,0,27,,,verify density denominator versus access count in selected source
+phase3_improved/processed/profile_selected_forecast.csv,emissions_co2e_ar5_total,27,27,0,27,,,verify source tonnes CO2e and GWP-AR5 filtering
+phase3_improved/processed/profile_selected_forecast.csv,emissions_co2e_ar5_energy,27,27,0,27,,,"verify source tonnes CO2e, energy sector, GWP-AR5 filtering"
+phase3_improved/processed/profile_selected_forecast.csv,renewable_capacity_mw,27,27,0,27,,,MW (processed column convention); verify plant-status filter
+phase3_improved/processed/profile_selected_forecast.csv,road_paved_km_proxy,27,27,0,27,,,road proxy: verify selected field and original unit
+phase3_improved/processed/profile_selected_forecast.csv,source_year_dup,27,27,0,27,,,verify data dictionary
+phase3_improved/processed/profile_selected_forecast.csv,profile_type,27,27,0,27,,,verify data dictionary
+phase3_improved/processed/profile_selected_forecast.csv,carbon_intensity_co2e_per_mwh,27,27,0,27,,,state emissions/consumption proxy; not a grid emission factor
+phase3_improved/processed/profile_selected_forecast.csv,broadband_per_capita_proxy,27,27,0,27,,,derived proxy: verify denominator and source variable
+phase3_improved/processed/profile_selected_forecast.csv,renewable_mw_per_twh_proxy,27,27,0,27,,,verify data dictionary
+phase3_improved/processed/profile_selected_forecast.csv,gdp_readiness_score,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,connectivity_score,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,energy_scale_score,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,renewable_score,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,carbon_score,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,demographic_score,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,logistics_score,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,readiness_composite_descriptive,27,27,0,27,,,verify data dictionary
+phase3_improved/processed/profile_selected_forecast.csv,energy_mwh,27,27,0,27,,,MWh (processed column convention)
+phase3_improved/processed/profile_selected_forecast.csv,forecast_energy_mwh,27,27,0,27,,,"MWh; annual forecast, not an observation"
+phase3_improved/processed/profile_selected_forecast.csv,forecast_growth_ratio,27,27,0,27,,,verify data dictionary
+phase3_improved/processed/profile_selected_forecast.csv,gdp_score,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,carbon_intensity,27,27,0,27,,,state emissions/consumption proxy; not a grid emission factor
+phase3_improved/processed/profile_selected_forecast.csv,carbon_utility,27,27,0,27,,,normalized score/index
+phase3_improved/processed/profile_selected_forecast.csv,region,27,27,0,27,,,verify data dictionary
+phase3_improved/processed/profile_selected_forecast.csv,forecast_low_mwh,27,27,0,27,,,MWh; planning lower bound
+phase3_improved/processed/profile_selected_forecast.csv,forecast_high_mwh,27,27,0,27,,,MWh; planning upper bound
+phase4/processed/profile_used.csv,population,27,27,0,27,,,persons
+phase4/processed/profile_used.csv,gdp_current_brl,27,27,0,27,,,currency: verify original GDP table multiplier and price basis
+phase4/processed/profile_used.csv,gdp_volume_index,27,27,0,27,,,index: verify reference/base year
+phase4/processed/profile_used.csv,gva_current_brl,27,27,0,27,,,currency: verify original GVA table multiplier and price basis
+phase4/processed/profile_used.csv,energy_consumption_mwh,27,27,0,27,,,MWh (processed column convention)
+phase4/processed/profile_used.csv,energy_consumers,27,27,0,27,,,verify data dictionary
+phase4/processed/profile_used.csv,broadband_value,27,27,0,27,,,verify density denominator versus access count in selected source
+phase4/processed/profile_used.csv,emissions_co2e_ar5_total,27,27,0,27,,,verify source tonnes CO2e and GWP-AR5 filtering
+phase4/processed/profile_used.csv,emissions_co2e_ar5_energy,27,27,0,27,,,"verify source tonnes CO2e, energy sector, GWP-AR5 filtering"
+phase4/processed/profile_used.csv,renewable_capacity_mw,27,27,0,27,,,MW (processed column convention); verify plant-status filter
+phase4/processed/profile_used.csv,road_paved_km_proxy,27,27,0,27,,,road proxy: verify selected field and original unit
+phase4/processed/profile_used.csv,source_year_dup,27,27,0,27,,,verify data dictionary
+phase4/processed/profile_used.csv,profile_type,27,27,0,27,,,verify data dictionary
+phase4/processed/profile_used.csv,carbon_intensity_co2e_per_mwh,27,27,0,27,,,state emissions/consumption proxy; not a grid emission factor
+phase4/processed/profile_used.csv,broadband_per_capita_proxy,27,27,0,27,,,derived proxy: verify denominator and source variable
+phase4/processed/profile_used.csv,renewable_mw_per_twh_proxy,27,27,0,27,,,verify data dictionary
+phase4/processed/profile_used.csv,gdp_readiness_score,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,connectivity_score,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,energy_scale_score,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,renewable_score,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,carbon_score,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,demographic_score,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,logistics_score,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,readiness_composite_descriptive,27,27,0,27,,,verify data dictionary
+phase4/processed/profile_used.csv,energy_mwh,27,27,0,27,,,MWh (processed column convention)
+phase4/processed/profile_used.csv,forecast_energy_mwh,27,27,0,27,,,"MWh; annual forecast, not an observation"
+phase4/processed/profile_used.csv,forecast_growth_ratio,27,27,0,27,,,verify data dictionary
+phase4/processed/profile_used.csv,gdp_score,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,carbon_intensity,27,27,0,27,,,state emissions/consumption proxy; not a grid emission factor
+phase4/processed/profile_used.csv,carbon_utility,27,27,0,27,,,normalized score/index
+phase4/processed/profile_used.csv,region,27,27,0,27,,,verify data dictionary
+phase4/processed/profile_used.csv,forecast_low_mwh,27,27,0,27,,,MWh; planning lower bound
+phase4/processed/profile_used.csv,forecast_high_mwh,27,27,0,27,,,MWh; planning upper bound
+processed/anatel_annual.csv,broadband_value,540,540,0,27,2007,2026,verify density denominator versus access count in selected source
+processed/anatel_annual.csv,broadband_source_files,540,540,0,27,2007,2026,verify data dictionary
+processed/aneel_current.csv,renewable_capacity_mw,27,27,0,27,,,MW (processed column convention); verify plant-status filter
+processed/aneel_current.csv,source_file,27,27,0,27,,,verify data dictionary
+processed/data_dictionary.csv,feature,27,27,0,0,,,verify data dictionary
+processed/data_dictionary.csv,panel_present,27,27,0,0,,,verify data dictionary
+processed/data_dictionary.csv,current_present,27,27,0,0,,,verify data dictionary
+processed/datacenter_pdf_evidence.csv,page,403,403,0,0,,,verify data dictionary
+processed/datacenter_pdf_evidence.csv,matched_terms,403,403,0,0,,,verify data dictionary
+processed/datacenter_pdf_evidence.csv,snippet,403,403,0,0,,,verify data dictionary
+processed/dnit_current.csv,road_paved_km_proxy,27,27,0,27,,,road proxy: verify selected field and original unit
+processed/epe_annual.csv,energy_consumption_mwh,621,621,0,27,2004,2026,MWh (processed column convention)
+processed/epe_annual.csv,energy_consumers,621,621,0,27,2004,2026,verify data dictionary
+processed/ibge_annual.csv,population,621,540,81,27,2001,2020,persons
+processed/ibge_annual.csv,gdp_current_brl,621,594,27,27,2002,2023,currency: verify original GDP table multiplier and price basis
+processed/ibge_annual.csv,gdp_volume_index,621,594,27,27,2002,2023,index: verify reference/base year
+processed/ibge_annual.csv,gva_current_brl,621,594,27,27,2002,2023,currency: verify original GVA table multiplier and price basis
+processed/merge_quality_report.csv,check,5,5,0,0,,,verify data dictionary
+processed/merge_quality_report.csv,value,5,5,0,0,,,verify data dictionary
+processed/missingness_report.csv,feature,26,26,0,0,,,verify data dictionary
+processed/missingness_report.csv,missing_n,26,26,0,0,,,verify data dictionary
+processed/missingness_report.csv,missing_fraction,26,26,0,0,,,verify data dictionary
+processed/seeg_annual.csv,emissions_co2e_ar5_total,1512,1512,0,27,1970,2025,verify source tonnes CO2e and GWP-AR5 filtering
+processed/seeg_annual.csv,emissions_co2e_ar5_energy,1512,1512,0,27,1970,2025,"verify source tonnes CO2e, energy sector, GWP-AR5 filtering"
+processed/source_provenance.csv,feature,22,22,0,0,,,verify data dictionary
+processed/source_provenance.csv,source_file,22,22,0,0,,,verify data dictionary
+processed/source_provenance.csv,temporal_status,22,22,0,0,,,verify data dictionary
+processed/state_current_profile.csv,population,27,27,0,27,,,persons
+processed/state_current_profile.csv,gdp_current_brl,27,27,0,27,,,currency: verify original GDP table multiplier and price basis
+processed/state_current_profile.csv,gdp_volume_index,27,27,0,27,,,index: verify reference/base year
+processed/state_current_profile.csv,gva_current_brl,27,27,0,27,,,currency: verify original GVA table multiplier and price basis
+processed/state_current_profile.csv,energy_consumption_mwh,27,27,0,27,,,MWh (processed column convention)
+processed/state_current_profile.csv,energy_consumers,27,27,0,27,,,verify data dictionary
+processed/state_current_profile.csv,broadband_value,27,27,0,27,,,verify density denominator versus access count in selected source
+processed/state_current_profile.csv,emissions_co2e_ar5_total,27,27,0,27,,,verify source tonnes CO2e and GWP-AR5 filtering
+processed/state_current_profile.csv,emissions_co2e_ar5_energy,27,27,0,27,,,"verify source tonnes CO2e, energy sector, GWP-AR5 filtering"
+processed/state_current_profile.csv,renewable_capacity_mw,27,27,0,27,,,MW (processed column convention); verify plant-status filter
+processed/state_current_profile.csv,road_paved_km_proxy,27,27,0,27,,,road proxy: verify selected field and original unit
+processed/state_current_profile.csv,source_year_dup,27,27,0,27,,,verify data dictionary
+processed/state_current_profile.csv,profile_type,27,27,0,27,,,verify data dictionary
+processed/state_current_profile.csv,carbon_intensity_co2e_per_mwh,27,27,0,27,,,state emissions/consumption proxy; not a grid emission factor
+processed/state_current_profile.csv,broadband_per_capita_proxy,27,27,0,27,,,derived proxy: verify denominator and source variable
+processed/state_current_profile.csv,renewable_mw_per_twh_proxy,27,27,0,27,,,verify data dictionary
+processed/state_current_profile.csv,gdp_readiness_score,27,27,0,27,,,normalized score/index
+processed/state_current_profile.csv,connectivity_score,27,27,0,27,,,normalized score/index
+processed/state_current_profile.csv,energy_scale_score,27,27,0,27,,,normalized score/index
+processed/state_current_profile.csv,renewable_score,27,27,0,27,,,normalized score/index
+processed/state_current_profile.csv,carbon_score,27,27,0,27,,,normalized score/index
+processed/state_current_profile.csv,demographic_score,27,27,0,27,,,normalized score/index
+processed/state_current_profile.csv,logistics_score,27,27,0,27,,,normalized score/index
+processed/state_current_profile.csv,readiness_composite_descriptive,27,27,0,27,,,verify data dictionary
+processed/state_year_panel.csv,broadband_value,378,378,0,27,2007,2020,verify density denominator versus access count in selected source
+processed/state_year_panel.csv,population,378,378,0,27,2007,2020,persons
+processed/state_year_panel.csv,gdp_current_brl,378,378,0,27,2007,2020,currency: verify original GDP table multiplier and price basis
+processed/state_year_panel.csv,gdp_volume_index,378,378,0,27,2007,2020,index: verify reference/base year
+processed/state_year_panel.csv,gva_current_brl,378,378,0,27,2007,2020,currency: verify original GVA table multiplier and price basis
+processed/state_year_panel.csv,energy_consumption_mwh,378,378,0,27,2007,2020,MWh (processed column convention)
+processed/state_year_panel.csv,energy_consumers,378,378,0,27,2007,2020,verify data dictionary
+processed/state_year_panel.csv,emissions_co2e_ar5_total,378,378,0,27,2007,2020,verify source tonnes CO2e and GWP-AR5 filtering
+processed/state_year_panel.csv,emissions_co2e_ar5_energy,378,378,0,27,2007,2020,"verify source tonnes CO2e, energy sector, GWP-AR5 filtering"
+processed/state_year_panel.csv,carbon_intensity_co2e_per_mwh,378,378,0,27,2007,2020,state emissions/consumption proxy; not a grid emission factor
+processed/state_year_panel.csv,broadband_per_capita_proxy,378,378,0,27,2007,2020,derived proxy: verify denominator and source variable

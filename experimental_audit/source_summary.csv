@@ -1,0 +1,16 @@
+﻿stage,source,files_n,tables_n,observed_union_start,observed_union_end,note
+processed,ANATEL fixed broadband,1,1,2007,2026,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+processed,ANEEL generation,1,1,,,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+processed,DNIT roads and logistics,1,1,,,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+processed,EPE electricity consumption,2,2,2004,2026-08,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+processed,IBGE population/regional accounts,1,1,2001,2023,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+processed,Integrated/derived data,10,10,2007,2020,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+processed,SEEG emissions,1,1,1970,2025,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+raw,ANATEL fixed broadband,27,26,2007-03,2026-09,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+raw,ANEEL generation,3,2,,,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+raw,DNIT roads and logistics,3,9,1934,2026-09,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+raw,Data-center report,1,0,,,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+raw,EPE electricity consumption,2,10,1970,2026-09,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+raw,IBGE population,1,1,2001,2020,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+raw,IBGE regional accounts,40,528,2002,2023,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.
+raw,SEEG emissions,1,4,1970,2025,Do not sum raw table counts as independent samples. Use processed per-feature coverage for the experiment.

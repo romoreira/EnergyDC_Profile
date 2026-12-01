@@ -1,0 +1,788 @@
+ENERGYDC PROFILE - EXPERIMENTAL DATA AUDIT
+Generated UTC: 2026-11-12T16:51:00.960092+00:00
+
+Read-only audit. Raw counts are structural; overlapping files/sheets are not independent samples.
+Temporal table coverage uses recorded coordinates; per-feature coverage excludes blank values.
+Wide-table coverage requires numeric cells, including zero; missing markers and notes are excluded.
+Observed coordinates, dataset-update dates, event dates, filesystem times, and download dates are separate.
+Missing download dates must be supplied manually; mtime and PDF creation dates are not download evidence.
+
+Files: 95 | Tables: 597 | Recorded errors: 0
+
+1. RAW SOURCES
+
+ANATEL fixed broadband: 27 files, 26 tables; observed union: 2007-03 to 2026-09.
+This union is NOT the common period used by the experiment.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2007-2010.csv :: [CSV] | rows=891606 | UF=27 | 2007-03..2010-12 | quarterly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2007-2010_Colunas.csv :: [CSV] | rows=88126 | UF=27 | 2007-03..2010-12 | quarterly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2011-2012.csv :: [CSV] | rows=1686782 | UF=27 | 2011-01..2012-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2011-2012_Colunas.csv :: [CSV] | rows=93532 | UF=27 | 2011-01..2012-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2013-2014.csv :: [CSV] | rows=2127568 | UF=27 | 2013-01..2014-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2013-2014_Colunas.csv :: [CSV] | rows=137301 | UF=27 | 2013-01..2014-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2015-2016.csv :: [CSV] | rows=2455265 | UF=27 | 2015-01..2016-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2015-2016_Colunas.csv :: [CSV] | rows=140309 | UF=27 | 2015-01..2016-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2017-2018.csv :: [CSV] | rows=2990060 | UF=27 | 2017-01..2018-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2017-2018_Colunas.csv :: [CSV] | rows=186396 | UF=27 | 2017-01..2018-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2019-2020.csv :: [CSV] | rows=3645104 | UF=27 | 2019-01..2020-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2019_2020_Colunas.csv :: [CSV] | rows=225738 | UF=27 | 2019-01..2020-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2021.csv :: [CSV] | rows=5864679 | UF=27 | 2021-01..2021-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2021_Colunas.csv :: [CSV] | rows=1013642 | UF=27 | 2021-01..2021-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2022.csv :: [CSV] | rows=6681036 | UF=27 | 2022-01..2022-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2022_Colunas.csv :: [CSV] | rows=857489 | UF=27 | 2022-01..2022-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2023.csv :: [CSV] | rows=7414001 | UF=27 | 2023-01..2023-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2023_Colunas.csv :: [CSV] | rows=882407 | UF=27 | 2023-01..2023-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2024.csv :: [CSV] | rows=7905318 | UF=27 | 2024-01..2024-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2024_Colunas.csv :: [CSV] | rows=1002401 | UF=27 | 2024-01..2024-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2025.csv :: [CSV] | rows=8156040 | UF=27 | 2025-01..2025-12 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2025_Colunas.csv :: [CSV] | rows=990497 | UF=27 | 2025-01..2025-12 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2026.csv :: [CSV] | rows=6362201 | UF=27 | 2026-01..2026-09 | monthly coordinates
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_2026_Colunas.csv :: [CSV] | rows=956898 | UF=27 | 2026-01..2026-09 | monthly coordinates
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Acessos_Banda_Larga_Fixa_Total.csv :: [CSV] | rows=205 | UF=0 | 2007-03..2026-09 | monthly coordinates with gaps/mixed spacing
+    Review: Potential alternative/overlapping representation; do not add to other file counts.
+  ANATEL/acessos_banda_larga_fixa/Densidade_Banda_Larga_Fixa.csv :: [CSV] | rows=1686750 | UF=27 | 2007-03..2026-09 | monthly coordinates with gaps/mixed spacing
+
+IBGE population: 1 files, 1 tables; observed union: 2001 to 2020.
+This union is NOT the common period used by the experiment.
+  DEMOGRAFIA/serie_2001_2020_TCU.xls :: Plan1 | rows=43 | UF=27 | 2001..2020 | annual coordinates
+
+IBGE regional accounts: 40 files, 528 tables; observed union: 2002 to 2023.
+This union is NOT the common period used by the experiment.
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.1 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.2 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.3 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.4 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.5 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.6 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.7 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.8 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.9 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.10 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.11 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.12 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela1.xls :: Tabela1.13 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela10.xls :: Tabela10.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela11.xls :: Tabela11.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela12.xls :: Tabela12.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela13.xls :: Tabela13.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela14.xls :: Tabela14.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela15.xls :: Tabela15.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela16.xls :: Tabela16.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela17.xls :: Tabela17.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela18.xls :: Tabela18.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.1 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.2 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.3 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.4 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.5 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.6 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.7 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.8 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.9 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.10 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.11 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.12 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela19.xls :: Tabela1.13 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela2.xls :: Tabela2.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela20.xls :: Tabela20.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela21.xls :: Tabela21.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela22.xls :: Tabela22.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela23.xls :: Tabela23.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.1 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.2 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.3 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.4 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.5 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.6 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.7 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.8 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.9 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.10 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.11 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.12 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela24.xls :: Tabela24.13 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela25.xls :: Tabela25.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela26.xls :: Tabela26.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela27.xls :: Tabela27.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.1 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.2 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.3 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.4 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.5 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.6 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.7 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.8 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.9 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.10 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.11 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.12 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela28.xls :: Tabela28.13 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela29.xls :: Tabela29.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela3.xls :: Tabela3.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela30.xls :: Tabela30.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela31.xls :: Tabela31.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela32.xls :: Tabela32.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.1 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.2 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.3 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.4 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.5 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.6 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.7 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.8 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.9 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.10 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.11 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.12 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela33.xls :: Tabela33.13 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela4.xls :: Tabela4.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela5.xls :: Tabela5.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela6.xls :: Tabela6.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela7.xls :: Tabela7.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.1 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.2 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.3 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.4 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.5 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.6 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.7 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.8 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.9 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.10 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.11 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.12 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela8.xls :: Tabela8.13 | rows=75 | UF=1 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.1 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.2 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.3 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.4 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.5 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.6 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.7 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.8 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.9 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.10 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.11 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.12 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Conta_da_Producao_2002_2023_xls/Tabela9.xls :: Tabela9.13 | rows=75 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab01.xls :: Tabela1 | rows=34 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab02.xls :: Tabela2 | rows=34 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab03.xls :: Tabela3 | rows=34 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab04.xls :: Tabela4 | rows=34 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.1 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.2 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.3 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.4 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.5 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.6 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.7 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.8 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.9 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.10 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.11 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.12 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab05.xls :: Tabela5.13 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Sumário | rows=14 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.1 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.2 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.3 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.4 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.5 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.6 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.7 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.8 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.9 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.10 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.11 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.12 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab06.xls :: Tabela6.13 | rows=35 | UF=27 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Sumário | rows=34 | UF=0 | ?..? | not established
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.1 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.2 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.3 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.4 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.5 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.6 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.7 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.8 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.9 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.10 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.11 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.12 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.13 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.14 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.15 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.16 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.17 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.18 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.19 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.20 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.21 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.22 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.23 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.24 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.25 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.26 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.27 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.28 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.29 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.30 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.31 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.32 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+  PIB-ESTADUAL/Especiais_2002_2023_xls/tab07.xls :: Tabela7.33 | rows=17 | UF=0 | 2002..2023 | annual coordinates
+
+EPE electricity consumption: 2 files, 10 tables; observed union: 1970 to 2026-09.
+This union is NOT the common period used by the experiment.
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: CONSUMO E NUMCONS SAM | rows=18808 | UF=0 | 2004-01..2026-09 | monthly coordinates
+    Source/event dates: [{"column": "DataVersao", "role": "dataset_update", "min": "2026-10-20T00:00:00", "max": "2026-10-20T00:00:00"}]
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: CONSUMO E NUMCONS SAM UF | rows=61503 | UF=27 | 2004-01..2026-08 | monthly coordinates
+    Source/event dates: [{"column": "DataVersao", "role": "dataset_update", "min": "2026-10-20T00:00:00", "max": "2026-10-20T00:00:00"}]
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: SETOR INDUSTRIAL POR RG | rows=31901 | UF=0 | 2012-01..2026-09 | monthly coordinates
+    Source/event dates: [{"column": "DataVersao", "role": "dataset_update", "min": "2026-10-20T00:00:00", "max": "2026-10-20T00:00:00"}]
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: SETOR INDUSTRIAL POR UF | rows=142590 | UF=27 | 2012-01..2026-08 | monthly coordinates
+    Source/event dates: [{"column": "DataVersao", "role": "dataset_update", "min": "2026-10-20T00:00:00", "max": "2026-10-20T00:00:00"}]
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: CONSUMO_BEN_RG_1970-1989 | rows=400 | UF=0 | 1970..1989 | annual coordinates
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: CONSUMO_ELETROBRAS_1990-2003 | rows=4200 | UF=0 | 1990-01..2003-12 | monthly coordinates
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: ANALISE CONS NUMCONS SAM | rows=6 | UF=0 | 2023-01..2026-09 | monthly coordinates
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: ANALISE CONS NUMCONS SAM UF | rows=28 | UF=27 | 2023-01..2026-08 | monthly coordinates
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: ANALISE SETOR IND POR RG | rows=38 | UF=0 | 2023-01..2026-09 | monthly coordinates
+  EPE/Dados_abertos_Consumo_Mensal.xlsx :: ANALISE SETOR IND POR UF | rows=38 | UF=0 | 2023-01..2026-08 | monthly coordinates
+
+SEEG emissions: 1 files, 4 tables; observed union: 1970 to 2025.
+This union is NOT the common period used by the experiment.
+  EMISSOES/Dados-nacionais-14.0.xlsx :: Consulta Estados 2025 | rows=112 | UF=0 | ?..? | not established
+    Review: Data cells beyond selected header width; review header detection.
+  EMISSOES/Dados-nacionais-14.0.xlsx :: Consulta Biomas 2025 | rows=112 | UF=0 | ?..? | not established
+    Review: Data cells beyond selected header width; review header detection.
+  EMISSOES/Dados-nacionais-14.0.xlsx :: Consulta Série Histórica | rows=111 | UF=0 | 1990..2025 | annual coordinates
+  EMISSOES/Dados-nacionais-14.0.xlsx :: Dados | rows=347138 | UF=27 | 1970..2025 | annual coordinates
+
+ANEEL generation: 3 files, 2 tables; observed union: not established to not established.
+This union is NOT the common period used by the experiment.
+  GERACAO_RENOVAVEL/siga-empreendimentos-geracao-diario.csv :: [CSV] | rows=24850 | UF=27 | ?..? | not established
+    Source/event dates: [{"column": "DatGeracaoConjuntoDados", "role": "dataset_update", "min": "2026-11-10T00:00:00", "max": "2026-11-10T00:00:00"}, {"column": "DatEntradaOperacao", "role": "event_date_not_snapshot_date", "min": "1900-01-03T00:00:00", "max": "2026-10-30T00:00:00"}, {"column": "DatInicioVigencia", "role": "event_date_not_snapshot_date", "min": "1970-07-17T00:00:00", "max": "2026-10-06T00:00:00"}, {"column": "DatFimVigencia", "role": "event_date_not_snapshot_date", "min": "1998-09-15T00:00:00", "max": "2063-01-14T00:00:00"}]
+  GERACAO_RENOVAVEL/siga-empreendimentos-geracao.csv :: [CSV] | rows=25046 | UF=27 | ?..? | not established
+    Source/event dates: [{"column": "DatGeracaoConjuntoDados", "role": "dataset_update", "min": "2026-11-01T00:00:00", "max": "2026-11-01T00:00:00"}, {"column": "DatEntradaOperacao", "role": "event_date_not_snapshot_date", "min": "1900-01-03T00:00:00", "max": "2026-10-02T00:00:00"}, {"column": "DatInicioVigencia", "role": "event_date_not_snapshot_date", "min": "1970-07-17T00:00:00", "max": "2026-10-06T00:00:00"}, {"column": "DatFimVigencia", "role": "event_date_not_snapshot_date", "min": "1998-09-15T00:00:00", "max": "2063-01-14T00:00:00"}]
+
+DNIT roads and logistics: 3 files, 9 tables; observed union: 1934 to 2026-09.
+This union is NOT the common period used by the experiment.
+  DNIT/contagem_trafego_vmda2022_snv_202301b.xlsx :: Metadados | rows=60 | UF=0 | ?..? | not established
+  DNIT/contagem_trafego_vmda2022_snv_202301b.xlsx :: SNV202301B | rows=6325 | UF=27 | 1934..1993 | annual coordinates
+  DNIT/levantamentos_pavimentada_2026_09.csv :: [CSV] | rows=96029 | UF=27 | 2026-09..2026-09 | single monthly coordinate
+    Source/event dates: [{"column": "Data Aval.", "role": "event_date_not_snapshot_date", "min": "2026-09-01T00:00:00", "max": "2026-09-30T00:00:00"}]
+  DNIT/snv_202407a.xlsx :: TABELA SNV | rows=7600 | UF=27 | ?..? | not established
+  DNIT/snv_202407a.xlsx :: RESUMO SNV | rows=34 | UF=27 | ?..? | not established
+  DNIT/snv_202407a.xlsx :: RESUMO ADMINISTRAÇÃO FEDERAL | rows=34 | UF=27 | ?..? | not established
+  DNIT/snv_202407a.xlsx :: RESUMO ESTADUAL COINCIDENTE | rows=34 | UF=27 | ?..? | not established
+  DNIT/snv_202407a.xlsx :: RESUMO CONCESSÃO FEDERAL | rows=34 | UF=27 | ?..? | not established
+  DNIT/snv_202407a.xlsx :: RESUMO CONVÊNIOS DE DELEGAÇÃO | rows=34 | UF=27 | ?..? | not established
+
+Data-center report: 1 files, 0 tables; observed union: not established to not established.
+This union is NOT the common period used by the experiment.
+
+2. PROCESSED DATA (EFFECTIVE INPUT COVERAGE)
+phase3/processed/epe_monthly_consumption.csv | rows=7344, columns=3, UF=27, period=2004-01..2026-08, frequency=monthly coordinates, repeated keys=0, exact duplicates=0
+phase3/processed/phase3_profile.csv | rows=27, columns=33, UF=27, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+  Review: source_year is reported separately from observed historical coverage. | source_year contains epoch-like numeric values; these are not treated as calendar years.
+phase3_improved/processed/profile_selected_forecast.csv | rows=27, columns=35, UF=27, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+  Review: source_year is reported separately from observed historical coverage. | source_year contains epoch-like numeric values; these are not treated as calendar years.
+phase4/processed/profile_used.csv | rows=27, columns=35, UF=27, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+  Review: source_year is reported separately from observed historical coverage. | source_year contains epoch-like numeric values; these are not treated as calendar years.
+processed/anatel_annual.csv | rows=540, columns=4, UF=27, period=2007..2026, frequency=annual coordinates, repeated keys=0, exact duplicates=0
+processed/aneel_current.csv | rows=27, columns=4, UF=27, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+  Review: source_year is reported separately from observed historical coverage. | source_year contains epoch-like numeric values; these are not treated as calendar years.
+processed/data_dictionary.csv | rows=27, columns=3, UF=0, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+processed/datacenter_pdf_evidence.csv | rows=403, columns=3, UF=0, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+processed/dnit_current.csv | rows=27, columns=3, UF=27, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+  Review: source_year is reported separately from observed historical coverage.
+processed/epe_annual.csv | rows=621, columns=4, UF=27, period=2004..2026, frequency=annual coordinates, repeated keys=0, exact duplicates=0
+processed/ibge_annual.csv | rows=621, columns=6, UF=27, period=2001..2023, frequency=annual coordinates, repeated keys=0, exact duplicates=0
+processed/merge_quality_report.csv | rows=5, columns=2, UF=0, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+processed/missingness_report.csv | rows=26, columns=3, UF=0, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+processed/seeg_annual.csv | rows=1512, columns=4, UF=27, period=1970..2025, frequency=annual coordinates, repeated keys=0, exact duplicates=0
+processed/source_provenance.csv | rows=22, columns=3, UF=0, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+processed/state_current_profile.csv | rows=27, columns=26, UF=27, period=snapshot/unspecified..snapshot/unspecified, frequency=not established, repeated keys=0, exact duplicates=0
+  Review: source_year is reported separately from observed historical coverage. | source_year contains epoch-like numeric values; these are not treated as calendar years.
+processed/state_year_panel.csv | rows=378, columns=13, UF=27, period=2007..2020, frequency=annual coordinates, repeated keys=0, exact duplicates=0
+
+3. PROCESSED FEATURE COVERAGE
+phase3/processed/epe_monthly_consumption.csv | consumption_mwh | nonempty=7344/7344 | UF=27 | observed=2004-01..2026-08 | MWh (processed column convention)
+phase3/processed/phase3_profile.csv | population | nonempty=27/27 | UF=27 | observed=?..? | persons
+phase3/processed/phase3_profile.csv | gdp_current_brl | nonempty=27/27 | UF=27 | observed=?..? | currency: verify original GDP table multiplier and price basis
+phase3/processed/phase3_profile.csv | gdp_volume_index | nonempty=27/27 | UF=27 | observed=?..? | index: verify reference/base year
+phase3/processed/phase3_profile.csv | gva_current_brl | nonempty=27/27 | UF=27 | observed=?..? | currency: verify original GVA table multiplier and price basis
+phase3/processed/phase3_profile.csv | energy_consumption_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh (processed column convention)
+phase3/processed/phase3_profile.csv | broadband_value | nonempty=27/27 | UF=27 | observed=?..? | verify density denominator versus access count in selected source
+phase3/processed/phase3_profile.csv | emissions_co2e_ar5_total | nonempty=27/27 | UF=27 | observed=?..? | verify source tonnes CO2e and GWP-AR5 filtering
+phase3/processed/phase3_profile.csv | emissions_co2e_ar5_energy | nonempty=27/27 | UF=27 | observed=?..? | verify source tonnes CO2e, energy sector, GWP-AR5 filtering
+phase3/processed/phase3_profile.csv | renewable_capacity_mw | nonempty=27/27 | UF=27 | observed=?..? | MW (processed column convention); verify plant-status filter
+phase3/processed/phase3_profile.csv | road_paved_km_proxy | nonempty=27/27 | UF=27 | observed=?..? | road proxy: verify selected field and original unit
+phase3/processed/phase3_profile.csv | carbon_intensity_co2e_per_mwh | nonempty=27/27 | UF=27 | observed=?..? | state emissions/consumption proxy; not a grid emission factor
+phase3/processed/phase3_profile.csv | broadband_per_capita_proxy | nonempty=27/27 | UF=27 | observed=?..? | derived proxy: verify denominator and source variable
+phase3/processed/phase3_profile.csv | energy_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh (processed column convention)
+phase3/processed/phase3_profile.csv | forecast_energy_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh; annual forecast, not an observation
+phase3/processed/phase3_profile.csv | carbon_intensity | nonempty=27/27 | UF=27 | observed=?..? | state emissions/consumption proxy; not a grid emission factor
+phase3_improved/processed/profile_selected_forecast.csv | population | nonempty=27/27 | UF=27 | observed=?..? | persons
+phase3_improved/processed/profile_selected_forecast.csv | gdp_current_brl | nonempty=27/27 | UF=27 | observed=?..? | currency: verify original GDP table multiplier and price basis
+phase3_improved/processed/profile_selected_forecast.csv | gdp_volume_index | nonempty=27/27 | UF=27 | observed=?..? | index: verify reference/base year
+phase3_improved/processed/profile_selected_forecast.csv | gva_current_brl | nonempty=27/27 | UF=27 | observed=?..? | currency: verify original GVA table multiplier and price basis
+phase3_improved/processed/profile_selected_forecast.csv | energy_consumption_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh (processed column convention)
+phase3_improved/processed/profile_selected_forecast.csv | broadband_value | nonempty=27/27 | UF=27 | observed=?..? | verify density denominator versus access count in selected source
+phase3_improved/processed/profile_selected_forecast.csv | emissions_co2e_ar5_total | nonempty=27/27 | UF=27 | observed=?..? | verify source tonnes CO2e and GWP-AR5 filtering
+phase3_improved/processed/profile_selected_forecast.csv | emissions_co2e_ar5_energy | nonempty=27/27 | UF=27 | observed=?..? | verify source tonnes CO2e, energy sector, GWP-AR5 filtering
+phase3_improved/processed/profile_selected_forecast.csv | renewable_capacity_mw | nonempty=27/27 | UF=27 | observed=?..? | MW (processed column convention); verify plant-status filter
+phase3_improved/processed/profile_selected_forecast.csv | road_paved_km_proxy | nonempty=27/27 | UF=27 | observed=?..? | road proxy: verify selected field and original unit
+phase3_improved/processed/profile_selected_forecast.csv | carbon_intensity_co2e_per_mwh | nonempty=27/27 | UF=27 | observed=?..? | state emissions/consumption proxy; not a grid emission factor
+phase3_improved/processed/profile_selected_forecast.csv | broadband_per_capita_proxy | nonempty=27/27 | UF=27 | observed=?..? | derived proxy: verify denominator and source variable
+phase3_improved/processed/profile_selected_forecast.csv | energy_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh (processed column convention)
+phase3_improved/processed/profile_selected_forecast.csv | forecast_energy_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh; annual forecast, not an observation
+phase3_improved/processed/profile_selected_forecast.csv | carbon_intensity | nonempty=27/27 | UF=27 | observed=?..? | state emissions/consumption proxy; not a grid emission factor
+phase3_improved/processed/profile_selected_forecast.csv | forecast_low_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh; planning lower bound
+phase3_improved/processed/profile_selected_forecast.csv | forecast_high_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh; planning upper bound
+phase4/processed/profile_used.csv | population | nonempty=27/27 | UF=27 | observed=?..? | persons
+phase4/processed/profile_used.csv | gdp_current_brl | nonempty=27/27 | UF=27 | observed=?..? | currency: verify original GDP table multiplier and price basis
+phase4/processed/profile_used.csv | gdp_volume_index | nonempty=27/27 | UF=27 | observed=?..? | index: verify reference/base year
+phase4/processed/profile_used.csv | gva_current_brl | nonempty=27/27 | UF=27 | observed=?..? | currency: verify original GVA table multiplier and price basis
+phase4/processed/profile_used.csv | energy_consumption_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh (processed column convention)
+phase4/processed/profile_used.csv | broadband_value | nonempty=27/27 | UF=27 | observed=?..? | verify density denominator versus access count in selected source
+phase4/processed/profile_used.csv | emissions_co2e_ar5_total | nonempty=27/27 | UF=27 | observed=?..? | verify source tonnes CO2e and GWP-AR5 filtering
+phase4/processed/profile_used.csv | emissions_co2e_ar5_energy | nonempty=27/27 | UF=27 | observed=?..? | verify source tonnes CO2e, energy sector, GWP-AR5 filtering
+phase4/processed/profile_used.csv | renewable_capacity_mw | nonempty=27/27 | UF=27 | observed=?..? | MW (processed column convention); verify plant-status filter
+phase4/processed/profile_used.csv | road_paved_km_proxy | nonempty=27/27 | UF=27 | observed=?..? | road proxy: verify selected field and original unit
+phase4/processed/profile_used.csv | carbon_intensity_co2e_per_mwh | nonempty=27/27 | UF=27 | observed=?..? | state emissions/consumption proxy; not a grid emission factor
+phase4/processed/profile_used.csv | broadband_per_capita_proxy | nonempty=27/27 | UF=27 | observed=?..? | derived proxy: verify denominator and source variable
+phase4/processed/profile_used.csv | energy_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh (processed column convention)
+phase4/processed/profile_used.csv | forecast_energy_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh; annual forecast, not an observation
+phase4/processed/profile_used.csv | carbon_intensity | nonempty=27/27 | UF=27 | observed=?..? | state emissions/consumption proxy; not a grid emission factor
+phase4/processed/profile_used.csv | forecast_low_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh; planning lower bound
+phase4/processed/profile_used.csv | forecast_high_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh; planning upper bound
+processed/anatel_annual.csv | broadband_value | nonempty=540/540 | UF=27 | observed=2007..2026 | verify density denominator versus access count in selected source
+processed/aneel_current.csv | renewable_capacity_mw | nonempty=27/27 | UF=27 | observed=?..? | MW (processed column convention); verify plant-status filter
+processed/dnit_current.csv | road_paved_km_proxy | nonempty=27/27 | UF=27 | observed=?..? | road proxy: verify selected field and original unit
+processed/epe_annual.csv | energy_consumption_mwh | nonempty=621/621 | UF=27 | observed=2004..2026 | MWh (processed column convention)
+processed/ibge_annual.csv | population | nonempty=540/621 | UF=27 | observed=2001..2020 | persons
+processed/ibge_annual.csv | gdp_current_brl | nonempty=594/621 | UF=27 | observed=2002..2023 | currency: verify original GDP table multiplier and price basis
+processed/ibge_annual.csv | gdp_volume_index | nonempty=594/621 | UF=27 | observed=2002..2023 | index: verify reference/base year
+processed/ibge_annual.csv | gva_current_brl | nonempty=594/621 | UF=27 | observed=2002..2023 | currency: verify original GVA table multiplier and price basis
+processed/seeg_annual.csv | emissions_co2e_ar5_total | nonempty=1512/1512 | UF=27 | observed=1970..2025 | verify source tonnes CO2e and GWP-AR5 filtering
+processed/seeg_annual.csv | emissions_co2e_ar5_energy | nonempty=1512/1512 | UF=27 | observed=1970..2025 | verify source tonnes CO2e, energy sector, GWP-AR5 filtering
+processed/state_current_profile.csv | population | nonempty=27/27 | UF=27 | observed=?..? | persons
+processed/state_current_profile.csv | gdp_current_brl | nonempty=27/27 | UF=27 | observed=?..? | currency: verify original GDP table multiplier and price basis
+processed/state_current_profile.csv | gdp_volume_index | nonempty=27/27 | UF=27 | observed=?..? | index: verify reference/base year
+processed/state_current_profile.csv | gva_current_brl | nonempty=27/27 | UF=27 | observed=?..? | currency: verify original GVA table multiplier and price basis
+processed/state_current_profile.csv | energy_consumption_mwh | nonempty=27/27 | UF=27 | observed=?..? | MWh (processed column convention)
+processed/state_current_profile.csv | broadband_value | nonempty=27/27 | UF=27 | observed=?..? | verify density denominator versus access count in selected source
+processed/state_current_profile.csv | emissions_co2e_ar5_total | nonempty=27/27 | UF=27 | observed=?..? | verify source tonnes CO2e and GWP-AR5 filtering
+processed/state_current_profile.csv | emissions_co2e_ar5_energy | nonempty=27/27 | UF=27 | observed=?..? | verify source tonnes CO2e, energy sector, GWP-AR5 filtering
+processed/state_current_profile.csv | renewable_capacity_mw | nonempty=27/27 | UF=27 | observed=?..? | MW (processed column convention); verify plant-status filter
+processed/state_current_profile.csv | road_paved_km_proxy | nonempty=27/27 | UF=27 | observed=?..? | road proxy: verify selected field and original unit
+processed/state_current_profile.csv | carbon_intensity_co2e_per_mwh | nonempty=27/27 | UF=27 | observed=?..? | state emissions/consumption proxy; not a grid emission factor
+processed/state_current_profile.csv | broadband_per_capita_proxy | nonempty=27/27 | UF=27 | observed=?..? | derived proxy: verify denominator and source variable
+processed/state_year_panel.csv | broadband_value | nonempty=378/378 | UF=27 | observed=2007..2020 | verify density denominator versus access count in selected source
+processed/state_year_panel.csv | population | nonempty=378/378 | UF=27 | observed=2007..2020 | persons
+processed/state_year_panel.csv | gdp_current_brl | nonempty=378/378 | UF=27 | observed=2007..2020 | currency: verify original GDP table multiplier and price basis
+processed/state_year_panel.csv | gdp_volume_index | nonempty=378/378 | UF=27 | observed=2007..2020 | index: verify reference/base year
+processed/state_year_panel.csv | gva_current_brl | nonempty=378/378 | UF=27 | observed=2007..2020 | currency: verify original GVA table multiplier and price basis
+processed/state_year_panel.csv | energy_consumption_mwh | nonempty=378/378 | UF=27 | observed=2007..2020 | MWh (processed column convention)
+processed/state_year_panel.csv | emissions_co2e_ar5_total | nonempty=378/378 | UF=27 | observed=2007..2020 | verify source tonnes CO2e and GWP-AR5 filtering
+processed/state_year_panel.csv | emissions_co2e_ar5_energy | nonempty=378/378 | UF=27 | observed=2007..2020 | verify source tonnes CO2e, energy sector, GWP-AR5 filtering
+processed/state_year_panel.csv | carbon_intensity_co2e_per_mwh | nonempty=378/378 | UF=27 | observed=2007..2020 | state emissions/consumption proxy; not a grid emission factor
+processed/state_year_panel.csv | broadband_per_capita_proxy | nonempty=378/378 | UF=27 | observed=2007..2020 | derived proxy: verify denominator and source variable
+
+4. TEMPORAL CONTINUITY
+Processed UF/table series with missing grid positions: 0.
+Monthly counts refer to a monthly grid even when raw observations are quarterly. See uf_time_coverage.csv.
+
+5. ACQUISITION AND PUBLICATION DETAILS TO CONFIRM
+Files with an explicitly supplied download date: 0.
+Complete acquisition_metadata_template.csv if dates, URLs, versions, and units were recorded elsewhere.
+Confirm: GDP multiplier/base year; broadband denominator; SEEG gas/metric/type/sector filters;
+ANEEL plant status and kW-to-MW conversion; DNIT road field/unit; source-year alignment.
+Processed counts are exported-row counts, not exact raw-to-retained lineage unless the pipeline records that mapping.
+Missingness here describes stored fields; it cannot establish whether earlier imputation occurred.
+
+6. EXECUTION ENVIRONMENT
+{
+  "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.31",
+  "processor": "x86_64",
+  "logical_cpu_count": 16,
+  "scope": "Audit runtime snapshot; confirm it matches the machine and package versions used for the experiment.",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.4.6",
+    "openpyxl": "3.1.5",
+    "xlrd": "2.0.2",
+    "pdfplumber": "0.11.10",
+    "pyyaml": "6.0.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "torch": "2.15.0",
+    "pymoo": "0.6.2",
+    "matplotlib": "3.11.2",
+    "geopandas": "1.2.0"
+  }
+}
+
+7. READ/DEPENDENCY ERRORS
+None recorded.
+
+SEND BACK: experimental_audit_report.txt + processed_features.csv + table_audit.csv.
+For any reading errors or unit questions, also send audit_details.json.

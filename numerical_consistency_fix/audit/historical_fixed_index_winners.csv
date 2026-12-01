@@ -1,0 +1,4 @@
+scenario_mw,variant,best_fixed_index
+250.0,5_core,0.5539492770802789
+500.0,4_original,0.5533314565907629
+1000.0,4_original,0.5548886481939416

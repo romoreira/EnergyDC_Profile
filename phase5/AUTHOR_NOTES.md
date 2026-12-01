@@ -1,0 +1,17 @@
+# Consistência do manuscrito
+
+1. **0.000 e 0.375 pertencem a comparações distintas.** `original_phase3` designa a configuração anterior com oito objetivos, previsão LSTM, inicialização sem baselines e limite energético pontual. `4_original` designa a ablação de quatro objetivos, executada com previsão selecionada, limites robustos e baselines na população inicial. O nome `4_original` é preservado apenas como identificador interno; nas figuras é “4 objectives”. Não substituir um desses valores pelo outro.
+
+2. **A razão histórica de aproximadamente 11,4× não é uma comparação de seis contra quatro objetivos.** Ela foi obtida entre configurações de oito objetivos. Além disso, o estimador anterior reduzia frentes com mais de 500 pontos. Essa razão não deve ser transportada para a nova ablação. A phase5 recalcula as métricas de todas as formulações sob um protocolo comum.
+
+3. **As mudanças nas fontes físicas exigem novas otimizações.** Os números antigos de carbono, readiness, índice, hipervolume, cobertura e alocação não devem ser combinados com os novos resultados. A phase5 não recria a comparação histórica LSTM versus previsão selecionada: o pacote de entradas fornece a previsão já selecionada. Se essa comparação experimental for mantida, precisa de uma nova execução específica sob o perfil corrigido, com as previsões e configurações correspondentes; seu ganho agregado não identifica isoladamente o efeito de cada mudança.
+
+4. **Ganhos e vencedores devem vir das novas tabelas.** `fixed_index_winners.csv` e `three_scenario_means.csv` identificam os resultados observados. Não pressupor que quatro objetivos vençam em todos os cenários ou que seis objetivos mantenham o maior hipervolume médio. Diferenciar índice escalar, volume dominado, cobertura e estabilidade por semente.
+
+5. **Figuras estaduais têm origem única.** Usar os novos arquivos gerados a partir de `six_objective_common_front.csv`. O mapa antigo e figuras copiadas de outros experimentos não representam essa mesma formulação. O readiness é a média descritiva de sete utilidades; o índice fixo inclui também diversificação e não determina sozinho a alocação otimizada.
+
+6. **Datas e unidades:** manter a distinção entre séries históricas e snapshots atuais. `profile_reference_years.csv`, `source_provenance.csv` e `aneel_current.csv` registram essas referências. Carbono/energia usa emissões estaduais totais e consumo estadual: seu significado é o proxy definido no método, não emissões atribuíveis à futura instalação.
+
+7. **Escopo da redação:** depois de receber a execução completa, atualizar Results and Discussion como uma discussão única, sem narrativa de desenvolvimento por fases. Os números correspondentes no resumo e na introdução também precisarão ser reconciliados; não são alterados automaticamente por este pacote. Encerrar com uma síntese de um parágrafo. Tratar alocações como sinais de planejamento regional e incluir uma única ressalva sobre avaliação de rede elétrica local, transmissão, água, terreno e backbone antes da implantação.
+
+8. **Cobertura e empates:** cobertura usa dominância fraca, incluindo igualdade. Com baselines na população inicial, cobertura 1.000 pode refletir a preservação dessas alternativas; isoladamente não estabelece melhoria estrita sobre elas. A tabela de vencedores do índice registra todos os empates numéricos (tolerância absoluta de 1e-12), sem selecionar arbitrariamente a primeira formulação.
