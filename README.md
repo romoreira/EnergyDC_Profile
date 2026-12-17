@@ -2,7 +2,7 @@
 
 Code to reproduce every table and figure of the paper *Forecast-Aware Multiobjective Capacity Allocation for AI Data Centers* (Moreira, Carvalho, Martins, Rodrigues Moreira, de Oliveira Silva).
 
-- **Code DOI:** CODE_DOI
+- **Code:** https://github.com/romoreira/EnergyDC_Profile
 - **Data DOI:** [10.5281/zenodo.25339252](https://doi.org/10.5281/zenodo.25339252) (raw public data snapshot and final results)
 
 ## Reproduce
