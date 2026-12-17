@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "EnergyDC_Profile: forecast-aware multiobjective capacity allocation for AI data centers"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/romoreira/EnergyDC_Profile"
+authors:
+  - {family-names: Moreira, given-names: Rodrigo, orcid: "https://orcid.org/0000-0002-9328-8618"}
+  - {family-names: Carvalho, given-names: "Tereza Cristina Melo de Brito", orcid: "https://orcid.org/0000-0002-0821-0614"}
+  - {family-names: Martins, given-names: "Joberto S. B.", orcid: "https://orcid.org/0000-0003-1310-9366"}
+  - {family-names: "Rodrigues Moreira", given-names: "Larissa Ferreira", orcid: "https://orcid.org/0000-0001-8947-9182"}
+  - {family-names: "de Oliveira Silva", given-names: "Flávio", orcid: "https://orcid.org/0000-0001-7051-7396"}

@@ -1,0 +1,25 @@
+{
+  "patch": "regional-quota-fallback-v1",
+  "reason": "Redistribute regional quotas only when the original initializer would fail; successful allocations are unchanged. SBX warning reporting is aggregated without changing arithmetic or random draws.",
+  "previous_code": {
+    "analysis.py": "df45b1d8bdea3e30874da298480f02a582428a01413e9efd5befd98eff4a860b",
+    "core.py": "e9cb1c89774393ba07637ac71013665ef4aa14e780022114c7051ea6021ccf0a",
+    "data.py": "420e00d3e59b087d85afff3b5f6e0aac8885132f95716a207f968ca86f1c8701",
+    "extract_population.py": "ab6915a0b9d945d032af5088255087e7496c1127f2d0a4d134f01679282dea7c",
+    "figures.py": "f17b952a92d00481893820a7c5f64f008974e09b360f492534fddcd8601af0b1",
+    "optimizers.py": "7309cb4ea0e50a08c1d81caf252faa58f20c3304394de4e99089ec7c2a554bbd",
+    "run_phase6.py": "b794f0b0c658c54a5c568a70a804950ae4da9b9eb91bf6e5a7a9fda9a386c6dd",
+    "test_phase6.py": "dec8229ac7b33cc395cf482e008cabacfd4f8dff2588aa0d55f45f246236cb57"
+  },
+  "current_code": {
+    "analysis.py": "df45b1d8bdea3e30874da298480f02a582428a01413e9efd5befd98eff4a860b",
+    "compatibility.py": "f433455e30b305a5c1416a1a2297f4d115d2917a7727eb8aa2862c907163e457",
+    "core.py": "8ba3638a96701c701b16ff79e1fc30d40de8951c79ba2917813550044440eb19",
+    "data.py": "420e00d3e59b087d85afff3b5f6e0aac8885132f95716a207f968ca86f1c8701",
+    "extract_population.py": "ab6915a0b9d945d032af5088255087e7496c1127f2d0a4d134f01679282dea7c",
+    "figures.py": "f17b952a92d00481893820a7c5f64f008974e09b360f492534fddcd8601af0b1",
+    "optimizers.py": "22a9fabb2143e6fa460ca2e8126cfaff8a2c9f7e0234da7d07454747da96407a",
+    "run_phase6.py": "6d9528911eaa22bce0fd8b91610fe47849265804cfd003bbc2d98ce5f04faba6",
+    "test_phase6.py": "84ef5975d73c79dfd89f39cf380eef3cd6e298430bff03ae69b5f09bb57c9f58"
+  }
+}
